@@ -15,8 +15,8 @@ class IpPurity {
     required this.broadcast,
   });
 
-  static const lowRiskMax = 40;
-  static const mediumRiskMax = 70;
+  static const lowRiskMax = 25;
+  static const mediumRiskMax = 50;
 
   final String ip;
 
